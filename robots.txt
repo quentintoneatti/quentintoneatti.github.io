@@ -1,0 +1,3 @@
+# Les moteurs de recherche peuvent lire tout le site, sauf le dossier documents
+User-agent: *
+Disallow: /documents/
