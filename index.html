@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quentin Toneatti, journaliste radio et presse écrite</title>
+  <meta name="description" content="Portfolio de Quentin Toneatti, journaliste&nbsp;: radio (K6FM, A2PRL, Airzen Radio) et presse écrite (So Press, Actu.fr, Boudu).">
+
+  <link rel="stylesheet" href="css/style.css">
+  <!-- defer = le script attend que la page soit prête -->
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <!-- ===== 1. LE GRAND TITRE ===== -->
+  <header class="tete" id="haut">
+    <div class="conteneur">
+      <h1 class="grand-nom"><span>Quentin</span> <span>Toneatti</span></h1>
+    </div>
+  </header>
+
+  <!-- ===== 2. LES ONGLETS =====
+       Chaque href="#..." renvoie à la section qui porte cet id.
+       L'onglet actif change tout seul pendant le défilement. -->
+  <nav class="barre" aria-label="Menu principal">
+    <div class="conteneur">
+      <a class="petit-nom" href="#haut">Quentin Toneatti</a>
+      <ul class="onglets">
+        <li><a href="#media">Mon média</a></li>
+        <li><a href="#radio">Radio</a></li>
+        <li><a href="#presse">Presse écrite</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="contenu">
+
+    <!-- ===== 3. ACCUEIL ===== -->
+    <section class="accueil" aria-label="Présentation">
+      <div class="conteneur accueil-grille">
+
+        <figure class="accueil-photo">
+          <img src="images/quentin-toneatti.jpg" width="640" height="800"
+               alt="Quentin Toneatti dans les tribunes d'un stade, écharpe du Toulouse FC autour du cou.">
+        </figure>
+
+        <div class="accueil-texte">
+          <p class="accroche">Journaliste polyvalent en prospection d'une prochaine rédaction.</p>
+          <p>Sur ce portfolio, vous trouverez quelques-unes de mes productions, réparties dans les différents onglets.</p>
+          <p>Basé à Toulouse, disponible partout en France.</p>
+          <div class="boutons">
+            <a class="bouton" href="#contact">Me contacter</a>
+            <!-- Emplacement du bouton CV -->
+          </div>
+        </div>
+
+        <!-- Extrait muet de 6 secondes qui tourne en boucle -->
+        <div class="accueil-extrait">
+          <video class="extrait-auto" muted loop playsinline preload="metadata" width="480" height="854"
+                 poster="images/audeo/fouilles-metro.jpg" src="videos/extrait-fouilles.mp4"
+                 aria-label="Extrait muet d'un reportage d'Audeo sur les fouilles du métro"></video>
+          <button class="pause" type="button" hidden>Pause</button>
+          <a class="extrait-lien" href="#media">
+            <img src="images/audeo/logo-audeo.png" width="72" height="72" alt="">
+            <span>Audeo, le média vidéo que j'ai fondé</span>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Les rédactions. Pour ajouter un logo : le déposer dans
+           images/logos/ puis copier une ligne <li>. L'ordre des lignes
+           est l'ordre d'affichage. -->
+      <div class="conteneur">
+        <h2 class="etiquette">Les rédactions</h2>
+        <ul class="logos">
+          <li><a href="#sofoot"><img src="images/logos/sofoot.png" width="447" height="447" alt="So Foot"></a></li>
+          <li><a href="#flash"><img src="images/logos/a2prl.png" width="400" height="400" alt="A2PRL"></a></li>
+          <li><a href="#k6fm"><img src="images/logos/k6fm.png" width="250" height="250" alt="K6FM"></a></li>
+          <li><a href="#actu"><img src="images/logos/actu.png" width="447" height="447" alt="Actu.fr"></a></li>
+          <li><a href="#airzen"><img src="images/logos/airzen.png" width="400" height="277" alt="Airzen Radio"></a></li>
+          <li><a href="#boudu"><img src="images/logos/boudu.png" width="225" height="225" alt="Boudu"></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 4. MON MÉDIA : Audeo, dans ses propres couleurs ===== -->
+    <section class="partie media" id="media" aria-labelledby="titre-media">
+      <div class="conteneur">
+
+        <div class="media-tete">
+          <img class="media-logo" src="images/audeo/logo-audeo.png" width="480" height="480" loading="lazy"
+               alt="Logo d'Audeo, avec la devise «&nbsp;Oser découvrir.&nbsp;»">
+          <div>
+            <h2 class="titre-partie" id="titre-media">Mon média</h2>
+            <p class="chapeau">Depuis novembre 2026</p>
+            <p class="citation">«&nbsp;Je vous emmène découvrir ce que vous ne prenez jamais le temps de regarder.&nbsp;»</p>
+            <p>Voilà la vocation d'Audeo, un média présent sur TikTok, Instagram, YouTube et Facebook, nourri par l'envie d'explorer le monde qui vous entoure. Le fromage de votre assiette, la pierre de votre façade, la saucisse de votre étal&nbsp;: des savoir-faire qui façonnent notre société, que vous côtoyez chaque jour, et que pourtant vous ne connaissez pas.</p>
+            <p>Chaque sujet part d'une question simple, que je vais poser à ceux qui font. J'en tire une vidéo verticale d'environ deux minutes, parfois prolongée par un reportage écrit.</p>
+          </div>
+        </div>
+
+        <!-- preload="none" : la vidéo ne se charge qu'au clic -->
+        <div class="media-videos">
+          <article>
+            <video controls playsinline preload="none" width="720" height="1280"
+                   poster="images/audeo/fouilles-metro.jpg" src="videos/audeo-fouilles-metro.mp4"
+                   aria-label="Vidéo&nbsp;: Comment fouille-t-on une ville avant d'y construire un métro ?"></video>
+            <h3>Comment <span class="insecable">fouille-t-on</span> une ville avant d'y construire un métro&nbsp;?</h3>
+            <a class="lien" href="https://www.instagram.com/reel/DgncqcoOgEw/">Voir sur Instagram</a>
+          </article>
+
+          <article>
+            <video controls playsinline preload="none" width="720" height="1280"
+                   poster="images/audeo/fromages.jpg" src="videos/audeo-fromages.mp4"
+                   aria-label="Vidéo&nbsp;: Comment fabrique-t-on des fromages différents avec le même lait ?"></video>
+            <h3>Comment <span class="insecable">fabrique-t-on</span> des fromages différents avec le même lait&nbsp;?</h3>
+            <a class="lien" href="https://www.instagram.com/reel/Dg5e6_rhygA/">Voir sur Instagram</a>
+          </article>
+
+          <div class="media-suite">
+            <h3>À voir aussi sur Instagram</h3>
+            <ul class="lignes">
+              <li><a href="https://www.instagram.com/reel/DgM9JMQBj_1/">Comment une plante verte donne-t-elle une teinture naturelle bleue&nbsp;?</a></li>
+              <li><a href="https://www.instagram.com/reel/Df66JlDtp9a/">Qu'est-ce qui fait qu'une saucisse a le droit de s'appeler saucisse de Toulouse&nbsp;?</a></li>
+            </ul>
+            <h3>Audeo, pourquoi ce nom&nbsp;?</h3>
+            <p>En latin, c'est «&nbsp;j'ose&nbsp;». Il vient du verbe <i lang="la">audere</i>&nbsp;: oser, entreprendre, risquer, dont dérive aussi «&nbsp;audace&nbsp;». C'est la ligne que je me suis fixée&nbsp;: pousser la porte, poser la question, aller voir de près.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== 5. RADIO ===== -->
+    <section class="partie radio" id="radio" aria-labelledby="titre-radio">
+      <div class="conteneur">
+
+        <div class="radio-tete">
+          <div>
+            <h2 class="titre-partie" id="titre-radio">Radio</h2>
+            <p class="chapeau">Flashs info, interviews et enquête, pour A2PRL, K6FM et Airzen Radio.</p>
+
+            <!-- Lecteur audio : le script dessine l'onde sonore du flash.
+                 Sans script, le lecteur normal du navigateur s'affiche. -->
+            <article class="lecteur" id="flash">
+              <div class="lecteur-tete">
+                <h3>Flash info</h3>
+                <img src="images/logos/a2prl.png" width="400" height="400" loading="lazy" alt="A2PRL">
+                <img src="images/logos/k6fm.png" width="250" height="250" loading="lazy" alt="K6FM">
+              </div>
+              <p>Deux flashs enchaînés&nbsp;: le premier réalisé pour A2PRL, le suivant pour K6FM.</p>
+              <audio controls preload="metadata" src="audio/flash-info-a2prl-k6fm.mp3">
+                <a href="audio/flash-info-a2prl-k6fm.mp3">Écouter le flash info (MP3)</a>
+              </audio>
+            </article>
+          </div>
+
+          <figure class="radio-photo">
+            <img src="images/studio-k6fm.jpg" width="800" height="1000" loading="lazy"
+                 alt="Quentin Toneatti de profil, casque sur les oreilles, au micro dans le studio de K6FM.">
+            <figcaption>Dans le studio de K6FM, en Côte-d'Or.</figcaption>
+          </figure>
+        </div>
+
+        <div class="duo">
+          <article class="bloc bloc-sombre">
+            <img class="pochette" src="images/veloccindustrie.jpg" width="600" height="600" loading="lazy"
+                 alt="Pochette du podcast Véloccindustrie : des vélos et des usines autour d'une carte de l'Occitanie.">
+            <p class="etiquette">Enquête en podcast, juin 2025</p>
+            <h3 class="titre-grand">La réindustrialisation du vélo en Occitanie</h3>
+            <p>«&nbsp;Véloccindustrie&nbsp;», enquête journalistique réalisée seul, de A à Z.</p>
+            <a class="lien" href="https://open.spotify.com/show/0MYyY0Ayc5Lbqzg4Lyw7tg">Écouter sur Spotify</a>
+          </article>
+
+          <!-- Interviews K6FM. Pour en ajouter une : copier une ligne <li> -->
+          <article class="bloc bloc-clair" id="k6fm">
+            <div class="bloc-tete">
+              <img src="images/logos/k6fm.png" width="250" height="250" loading="lazy" alt="K6FM">
+              <h3>Municipales 2026 à Dijon</h3>
+            </div>
+            <p>Interviews de candidats pour K6FM, à écouter sur k6fm.com.</p>
+            <ul class="lignes">
+              <li><a href="https://www.k6fm.com/podcast-municipales-2026-le-programme-de-nathalie-koenders-a-dijon"><span>Maire sortante et candidate PS</span> Le programme de Nathalie Koenders</a></li>
+              <li><a href="https://www.k6fm.com/podcast-municipales-2026-le-programme-de-thierry-coudert-a-dijon"><span>Candidat RN</span> Le programme de Thierry Coudert</a></li>
+              <li><a href="https://www.k6fm.com/podcast-municipales-2026-le-programme-d-emmanuel-bichot-a-dijon"><span>Candidat LR</span> Le programme d'Emmanuel Bichot</a></li>
+              <li><a href="https://www.k6fm.com/podcast-municipales-2026-le-programme-d-olivier-minard-a-dijon"><span>Candidat LFI</span> Le programme d'Olivier Minard</a></li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="duo duo-bas">
+          <div class="interviews">
+            <h3>Interviews d'actualité</h3>
+            <p>En studio et sur le terrain pour K6FM, à retrouver sur k6fm.com.</p>
+            <ul class="lignes">
+              <li><a href="https://www.k6fm.com/quetigny-mutuelle-municipale-renovation-thermique-securite-isabelle-pasteur-liste-ses-projets"><span>Juin 2026</span> Quetigny&nbsp;: mutuelle municipale, rénovation thermique, sécurité... Isabelle Pasteur liste ses projets</a></li>
+              <li><a href="https://www.k6fm.com/sebastien-chenu-vice-president-du-rn-repond-a-nos-questions-pour-sa-venue-a-nuits-saint-georges"><span>Juin 2026</span> Sébastien Chenu, vice-président du RN, répond à nos questions pour sa venue à Nuits-Saint-Georges</a></li>
+              <li><a href="https://www.k6fm.com/securite-urbanisme-scolaire-projets-frederic-goulier-maire-de-saint-apollinaire-fait-le-point"><span>Juin 2026</span> Sécurité, urbanisme, scolaire, projets... Frédéric Goulier, maire de Saint-Apollinaire, fait le point</a></li>
+            </ul>
+            <!-- <details> = bloc qui s'ouvre au clic, sans script -->
+            <details>
+              <summary>Voir les 6 autres interviews</summary>
+              <ul class="lignes">
+                <li><a href="https://www.k6fm.com/on-craint-des-degradations-l-aerodrome-de-beaune-toujours-bloque-les-consequences-sont-multiples"><span>Juin 2026</span> «&nbsp;On craint des dégradations&nbsp;»&nbsp;: l'aérodrome de Beaune toujours bloqué, les conséquences sont multiples</a></li>
+                <li><a href="https://www.k6fm.com/je-vois-l-inquietude-des-gens-catherine-hervieu-sur-la-sante-environnementale-en-cote-d-or"><span>Mai 2026</span> «&nbsp;Je vois l'inquiétude des gens&nbsp;»&nbsp;: Catherine Hervieu (EELV) sur la santé environnementale en Côte-d'Or</a></li>
+                <li><a href="https://www.k6fm.com/la-misere-du-monde-rene-lioret-presente-son-texte-d-abrogation-du-titre-de-sejour-pour-soins"><span>Mai 2026</span> «&nbsp;La misère du monde&nbsp;»&nbsp;: René Lioret (RN) présente son texte d'abrogation du titre de séjour pour soins</a></li>
+                <li><a href="https://www.k6fm.com/police-municipale-projets-en-cours-futur-du-stade-de-foot-adrien-guene-fait-le-point-a-talant"><span>Mai 2026</span> Talant&nbsp;: police municipale, projets en cours, futur du stade de foot, Adrien Guené (LR) fait le point</a></li>
+                <li><a href="https://www.k6fm.com/conflit-au-moyen-orient-pourquoi-le-prix-des-carburants-augmente-t-il"><span>Avril 2026</span> Conflit au Moyen-Orient&nbsp;: pourquoi le prix des carburants augmente-t-il&nbsp;? Emmanuel Ampaud y répond</a></li>
+                <li><a href="https://www.k6fm.com/preserver-le-pouvoir-d-achat-oceane-godard-explique-son-projet-de-loi-d-acompte-sur-salaire"><span>Avril 2026</span> «&nbsp;Préserver le pouvoir d'achat&nbsp;»&nbsp;: Océane Godard (PS) explique son projet de loi d'acompte sur salaire</a></li>
+              </ul>
+            </details>
+          </div>
+
+          <article class="bloc bloc-clair" id="airzen">
+            <img class="bloc-logo" src="images/logos/airzen.png" width="400" height="277" loading="lazy" alt="Airzen Radio">
+            <p class="etiquette">Interview, avril 2024</p>
+            <h3>Développement personnel&nbsp;: <span class="insecable">qu'est-ce</span> que le mystérieux effet papillon&nbsp;?</h3>
+            <p>Avec le mentaliste Taha Mansour, qui y a consacré un spectacle.</p>
+            <a class="lien" href="https://www.airzen.fr/developpement-personnel-quest-ce-que-le-mysterieux-effet-papillon/">Écouter sur Airzen Radio</a>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== 6. PRESSE ÉCRITE ===== -->
+    <section class="partie presse" id="presse" aria-labelledby="titre-presse">
+      <div class="conteneur">
+        <h2 class="titre-partie" id="titre-presse">Presse écrite</h2>
+        <p class="chapeau">Actualité locale, portrait, football. Des articles réalisés sur le terrain.</p>
+
+        <!-- So Foot : un grand article à gauche, deux à droite -->
+        <div class="sofoot" id="sofoot">
+          <article class="sofoot-une">
+            <img class="vignette-logo" src="images/logos/sofoot.png" width="447" height="447" loading="lazy" alt="So Foot">
+            <p class="etiquette">Supporters, mai 2025</p>
+            <h3 class="titre-grand"><a href="https://www.sofoot.com/articles/je-peux-mourir-demain-ce-nest-pas-grave-les-champs-elysees-theatre-du-triomphe-fete-par-les-parisiens">«&nbsp;Ça fait 40 ans que j'attends cette finale&nbsp;»&nbsp;: les Champs-Élysées, théâtre du triomphe parisien</a></h3>
+            <p>La fête des supporters parisiens sur les Champs-Élysées.</p>
+            <span class="lien" aria-hidden="true">Lire sur So Foot</span>
+          </article>
+
+          <article>
+            <p class="etiquette">Ligue des champions, mai 2025</p>
+            <h3><a href="https://www.sofoot.com/articles/ligue-des-champions-french-gunners-qui-etes-vous-les-supporters-francais-darsenal">Qui êtes-vous, les French Gunners&nbsp;?</a></h3>
+            <p>Portrait de groupe des supporters français du club londonien.</p>
+            <span class="lien" aria-hidden="true">Lire sur So Foot</span>
+          </article>
+
+          <article>
+            <p class="etiquette">Football féminin, avril 2025</p>
+            <h3><a href="https://www.sofoot.com/articles/football-feminin-le-besoin-imperieux-de-prendre-la-parole-pour-poursuivre-son-essor">Où sont les porte-parole du foot féminin français&nbsp;?</a></h3>
+            <p>La prise de parole, un enjeu pour le développement du football féminin.</p>
+            <span class="lien" aria-hidden="true">Lire sur So Foot</span>
+          </article>
+        </div>
+
+        <!-- Articles papier, montrés en image -->
+        <div class="papiers">
+          <article class="papier" id="boudu">
+            <a class="papier-image" href="images/presse/bapla.jpg">
+              <img src="images/presse/bapla.jpg" width="1377" height="838" loading="lazy"
+                   alt="Double page «&nbsp;Family business&nbsp;» dans Boudu&nbsp;: à gauche, la photo du créateur de Ba plâ et de son grand-père ; à droite, l'article.">
+            </a>
+            <div class="papier-texte">
+              <img class="vignette-logo rond" src="images/logos/boudu.png" width="225" height="225" loading="lazy" alt="Boudu">
+              <div>
+                <p class="etiquette">Portrait, juillet 2025</p>
+                <h3><a href="images/presse/bapla.jpg">Family business</a></h3>
+                <p>Ba plâ, marque de vêtements occitane. Portrait pour le magazine Boudu, un mensuel toulousain.</p>
+                <p class="credit">Photo&nbsp;: Rémi Benoit</p>
+                <span class="lien" aria-hidden="true">Lire l'article en image</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="papier" id="pastel">
+            <a class="papier-image" href="article-pastel.html">
+              <img src="images/presse/pastel-1.jpg" width="1245" height="742" loading="lazy"
+                   alt="Première double page de l'article «&nbsp;Pastel, le retour de l'or bleu occitan&nbsp;».">
+            </a>
+            <div class="papier-texte">
+              <span class="vignette-logo logo-texte">Pause</span>
+              <div>
+                <p class="etiquette">Reportage, octobre 2024</p>
+                <h3><a href="article-pastel.html">Pastel, le retour de l'or bleu occitan</a></h3>
+                <p>Reportage réalisé sur le pastel et sa résurrection après un âge d'or médiéval.</p>
+                <p class="credit">Photos&nbsp;: Quentin Toneatti</p>
+                <span class="lien" aria-hidden="true">Lire l'article en images</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <article class="local" id="actu">
+          <img class="vignette-logo" src="images/logos/actu.png" width="447" height="447" loading="lazy" alt="Actu.fr">
+          <div>
+            <p class="etiquette">Actualité locale, 2023-2024</p>
+            <h3><a href="https://actu.fr/auteur/quentin-toneatti-actu-fr">La Voix du Midi Lauragais</a></h3>
+            <p>Sujets locaux pour l'hebdomadaire du Lauragais, publiés sur Actu.fr.</p>
+          </div>
+          <span class="lien" aria-hidden="true">Lire sur Actu.fr</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 7. CONTACT ===== -->
+    <section class="partie contact" id="contact" aria-labelledby="titre-contact">
+      <div class="conteneur contact-grille">
+        <div>
+          <h2 class="titre-partie" id="titre-contact">Contact</h2>
+          <p class="chapeau">Basé à Toulouse, disponible partout en France.</p>
+        </div>
+        <!-- Si une coordonnée change, la corriger dans href ET dans le texte -->
+        <ul class="coordonnees">
+          <li><a href="mailto:q.toneatti@hotmail.com"><span>E-mail</span> q.toneatti@hotmail.com</a></li>
+          <li><a href="tel:+33780535761"><span>Téléphone</span> 07 80 53 57 61</a></li>
+          <li><a href="https://www.linkedin.com/in/quentin-toneatti-801710296/"><span>LinkedIn</span> Quentin Toneatti</a></li>
+          <!-- Emplacement de la ligne CV -->
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <p>© 2026 Quentin Toneatti</p>
+    </div>
+  </footer>
+
+</body>
+</html>
